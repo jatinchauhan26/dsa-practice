@@ -375,3 +375,5 @@ int main(){
     cout << "no is not palindrome";
  }
 }
+
+

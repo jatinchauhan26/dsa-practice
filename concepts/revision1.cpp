@@ -353,27 +353,3 @@
 // };
 
 
-
-
-
-
-#include<iostream>
-using namespace std;
-int main(){
- int n = 129;
- int original = n;
- int rev = 0;
- while(n>0){
-   int  ld = n%10;
-   rev = rev*10 + ld;
-   n = n / 10;
- }
- if(rev == original){
- cout << "no. is palindrome ";
- }
- else {
-    cout << "no is not palindrome";
- }
-}
-
-

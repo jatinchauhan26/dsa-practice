@@ -79,8 +79,8 @@
 // #include <iostream>
 // using namespace std ;
 // int arr[] = {5,8,11,15,4,2};
-// int larger = 0;
-// int second_larger = 0;
+// int larger = INT_MIN;
+// int second_larger = INT_MIN;
 // int n = sizeof(arr)/sizeof(int);
 // int main (){
 // for(int i = 0 ; i < n ;  i++ ){
